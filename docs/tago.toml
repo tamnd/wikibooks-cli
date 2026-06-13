@@ -1,0 +1,10 @@
+title       = "wb"
+baseURL     = "https://wikibooks-cli.tamnd.com/"
+description = "Browse English Wikibooks"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/wikibooks-cli"
